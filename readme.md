@@ -2,7 +2,7 @@
 
 # Hi, I'm Arooba Iqbal 👋
 
-### AI Automation Engineer · n8n & Workflow Automation · AI Agents · Python
+### AI Automation Engineer · n8n & Workflow Automation · AI Agents · Claude Code
 
 <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=2F81F7&center=true&vCenter=true&width=620&lines=I+build+AI+agents+that+do+real+work;n8n+%7C+Make+%7C+Zapier+%7C+OpenAI+%7C+Vapi;RAG+agents%2C+voice+agents+%26+lead+automation;Python%2C+Selenium+%26+web+scraping" alt="Typing SVG" /></a>
 
