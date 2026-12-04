@@ -39,8 +39,9 @@
 ![Zoho](https://img.shields.io/badge/Zoho-E42527?style=flat-square&logo=zoho&logoColor=white)
 ![GoHighLevel](https://img.shields.io/badge/GoHighLevel%20%28GHL%29-0B5CFF?style=flat-square&logoColor=white)
 ![Adalo](https://img.shields.io/badge/Adalo-1E1E1E?style=flat-square&logoColor=white)
-![Google Sheets](https://img.shields.io/badge/Google%20Sheets-34A853?style=flat-square&logo=googlesheets&logoColor=white)
-![Gmail](https://img.shields.io/badge/Gmail-EA4335?style=flat-square&logo=gmail&logoColor=white)
+![Claude Code](https://img.shields.io/badge/Claude%20Code-D97757?style=flat-square&logo=claude&logoColor=white)
+![GPT](https://img.shields.io/badge/GPT-74AA9C?style=flat-square&logo=openai&logoColor=white)
+![Microsoft 365](https://img.shields.io/badge/Microsoft%20365-0078D4?style=flat-square&logo=microsoft&logoColor=white)
 
 **Programming & Data**
 
