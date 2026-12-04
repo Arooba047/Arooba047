@@ -98,8 +98,8 @@
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=Arooba047&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&theme=transparent&title_color=2F81F7&icon_color=2F81F7" alt="GitHub stats" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Arooba047&layout=compact&hide_border=true&theme=transparent&title_color=2F81F7" alt="Top languages" />
+<img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Arooba047&theme=github_dark" alt="GitHub stats" />
+<img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Arooba047&theme=github_dark" alt="Top languages" />
 
 <img src="https://streak-stats.demolab.com?user=Arooba047&hide_border=true&theme=transparent&ring=2F81F7&fire=EA4B71&currStreakLabel=2F81F7" alt="GitHub streak" />
 
