@@ -17,7 +17,7 @@
 ## 🧠 About Me
 
 - 🤖 **AI Automation Engineer** — I design AI agents and automated workflows that remove manual work from sales, marketing and operations.
-- ⚙️ Day-to-day stack: **n8n, Make, Zapier, OpenAI, Vapi AI**, plus CRMs like **HubSpot & Zoho**.
+- ⚙️ Day-to-day stack: **n8n, Make, Zapier, OpenAI, Vapi AI**, plus CRMs like **GoHighLevel (GHL), HubSpot & Zoho**.
 - 🧩 Built **15+ production-style n8n workflows**: RAG agents, voice call agents, lead generation/enrichment, email classification and content automation.
 - 🐍 Strong **Python** background — Selenium & BeautifulSoup automation, data scraping, NLP/ML and Django backends.
 - 🏗️ Currently building internal AI automations and a company-wide knowledge bot at **Xircon Homes**.
@@ -37,6 +37,7 @@
 ![LangChain](https://img.shields.io/badge/RAG%20Agents-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
 ![HubSpot](https://img.shields.io/badge/HubSpot-FF7A59?style=flat-square&logo=hubspot&logoColor=white)
 ![Zoho](https://img.shields.io/badge/Zoho-E42527?style=flat-square&logo=zoho&logoColor=white)
+![GoHighLevel](https://img.shields.io/badge/GoHighLevel%20%28GHL%29-0B5CFF?style=flat-square&logoColor=white)
 ![Adalo](https://img.shields.io/badge/Adalo-1E1E1E?style=flat-square&logoColor=white)
 ![Google Sheets](https://img.shields.io/badge/Google%20Sheets-34A853?style=flat-square&logo=googlesheets&logoColor=white)
 ![Gmail](https://img.shields.io/badge/Gmail-EA4335?style=flat-square&logo=gmail&logoColor=white)
